@@ -1,0 +1,16 @@
+{
+  "name": "binance-alpha-ws-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js subscriber for Binance Alpha WebSocket market data",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "all-tokens": "node src/index.js came@allTokens@ticker24",
+    "agg-trade": "node src/index.js alpha_474usdt@aggTrade",
+    "depth": "node src/index.js alpha_474usdt@fulldepth@500ms"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
